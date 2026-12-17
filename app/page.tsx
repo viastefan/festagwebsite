@@ -5,7 +5,7 @@ import { Reveal } from "./_components/ui/Reveal";
 import { Stage } from "./_components/ui/Window";
 import { AskScene, DecisionScene, FeedScene, HandoffScene, HeroApp } from "./_components/appdemo/AppDemo";
 import { CtaBand, SectionHead } from "./_components/ui/Section";
-import { StatStrip } from "./_components/ui/Blocks2";
+import { KeyList, StatStrip } from "./_components/ui/Blocks2";
 import {
   ConnectorMarquee,
   FeatureBlock,
@@ -121,6 +121,23 @@ export default function HomePage() {
           </div>
           <Reveal style={{ marginTop: 20 }}>
             <TextLink href="/security">Sicherheit und Datenschutz im Detail</TextLink>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* ───────── Aufträge: Leute finden, die mit KI sparsam bauen ───────── */}
+      <section className="section section--flush-top">
+        <div className="wrap wrap--wide">
+          <SectionHead title="Leute finden, die mit KI sparsam bauen." />
+          <KeyList
+            items={[
+              { title: "Abgenommene Arbeit zuerst", body: "Angebote stehen nach dem, was andere wirklich angenommen haben." },
+              { title: "KI-Einsatz je Lieferung", body: "Der Coding-Agent meldet die Tokens, Festag vergleicht sie mit allen anderen." },
+              { title: "Nie nach Preis allein", body: "Wer sparsam und belegt liefert, steht vorn, nicht wer am billigsten ist." },
+            ]}
+          />
+          <Reveal style={{ marginTop: 20 }}>
+            <TextLink href="/auftraege">So funktionieren Aufträge</TextLink>
           </Reveal>
         </div>
       </section>

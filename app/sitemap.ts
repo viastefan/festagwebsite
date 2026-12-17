@@ -14,6 +14,7 @@ const ROUTES = [
   "/memory/prompts",
   "/memory/token-economics",
   "/memory/connect",
+  "/auftraege",
   "/pricing",
   "/developers",
   "/security",

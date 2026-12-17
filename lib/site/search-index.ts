@@ -30,6 +30,7 @@ const PAGES: SearchEntry[] = [
   { id: "p-ext", kind: "Seite", title: "Chrome Extension", text: "Status, Entscheidungen und Screenshots direkt im Browser erfassen.", href: "/extension", kw: "browser erweiterung capture" },
   { id: "p-price", kind: "Seite", title: "Preise", text: "Free, Pro für 7 € im Monat, Enterprise. Aven-Guthaben, Aufladung, Projekte zum Festpreis.", href: "/pricing", kw: "kosten abo guthaben pro free festpreis" },
   { id: "p-ent", kind: "Seite", title: "Enterprise", text: "White-Label, SSO, Datenresidenz, Security-Review und Onboarding für Organisationen.", href: "/enterprise", kw: "white label sso saml scim agentur" },
+  { id: "p-market", kind: "Seite", title: "Aufträge", text: "Anfrage veröffentlichen, Angebote nach abgenommener Arbeit, geprüften Belegen und gemeldetem KI-Einsatz vergleichen.", href: "/auftraege", kw: "entwickler finden freelancer marktplatz tokens ki sparsam angebot" },
   { id: "p-dev", kind: "Seite", title: "API und Plugin", text: "Token erstellen, Nachrichten senden, MCP-Plugin für Claude Code, Cursor und Codex.", href: "/developers", kw: "api entwickler mcp token curl schnittstelle" },
   { id: "p-sec", kind: "Seite", title: "Sicherheit und Vertrauen", text: "Server in Deutschland, kein Training auf euren Daten, Freigabe vor jedem Versand.", href: "/security", kw: "datenschutz dsgvo avv sicher überwachung" },
   { id: "p-docs", kind: "Seite", title: "Guides", text: "Einstieg, Connectors, Client Portal, White-Label und mehr.", href: "/docs", kw: "dokumentation hilfe anleitung" },
